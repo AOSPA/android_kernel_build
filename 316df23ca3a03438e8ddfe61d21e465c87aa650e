@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b114b087_177b61c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001170
+      },
+      "writtenOn": "2026-09-06T07:32:35Z",
+      "side": 1,
+      "message": "Now we can define multiple kernel config fragments and build without error",
+      "revId": "316df23ca3a03438e8ddfe61d21e465c87aa650e",
+      "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
+    }
+  ]
+}
